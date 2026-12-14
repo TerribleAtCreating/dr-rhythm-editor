@@ -88,7 +88,7 @@ A GameMaker limitation however saves the songs with the timestamps truncated to 
 - Song data files suffixed with `_export.txt` should be modded into the game manually, but this is completely optional.
 
 To send custom charts to others, you must provide all 3-5 (depending on what you edited) song data files and the `songlist.txt` file.
-These will automatically be processed by the mpd and will allow you and others to play the chart you made.
+These will automatically be processed by the mod and will allow you and others to play the chart you made.
 ## Configuring stems in songs
 When creating a custom song, you will be asked to provide a "no guitar" stem and a "with guitar" stem. these can either:
 - Be the same file (this will make them mutually exclusive in playthroughs)
